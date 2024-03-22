@@ -2,7 +2,7 @@
 
 This guide provides step-by-step instructions on how to set up and install DevGram—a social media platform designed exclusively for developers. Before proceeding with the installation, please ensure that you have the following prerequisites:
 
-- Node.js (version 18 or above) and npm (Node Package Manager) installed on your machine.
+- Node.js (version 20 or above) and npm (Node Package Manager) installed on your machine.
 - MongoDB database server installed and running.
 - Google and GitHub developer accounts (for authentication purposes).
 
