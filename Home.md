@@ -12,7 +12,7 @@ Welcome to the DevGram Wiki! This wiki provides comprehensive documentation for 
 
 ## Project Overview
 
-DevGram is a social media platform that aims to connect developers worldwide. It provides a dedicated space for developers to share their coding journey, collaborate on projects, and engage with the developer community. Built using React, Bootstrap, Node.js, and MySQL, DevGram offers a seamless user experience with features tailored specifically for developers.
+DevGram is a social media platform that aims to connect developers worldwide. It provides a dedicated space for developers to share their coding journey, collaborate on projects, and engage with the developer community. Built using React, Bootstrap, Node.js, and MongoDB, DevGram offers a seamless user experience with features tailored specifically for developers.
 
 To learn more about the project, its features, and the technologies used, please refer to the [README.md](https://github.com/Gopal-Khadka/devgram/blob/main/README.md) file.
 
@@ -22,7 +22,7 @@ To set up DevGram locally on your machine, follow the steps outlined in the [Ins
 
 ## Architecture
 
-The DevGram application follows a client-server architecture, with the frontend built using React and Bootstrap, and the backend implemented using Node.js. The database is managed using MySQL. For a detailed overview of the project's architecture, including the component structure and data flow, refer to the [Architecture](https://github.com/Gopal-Khadka/devgram/wiki/Architecture) page.
+The DevGram application follows a client-server architecture, with the frontend built using React and Bootstrap, and the backend implemented using Node.js. The database is managed using MongoDB. For a detailed overview of the project's architecture, including the component structure and data flow, refer to the [Architecture](https://github.com/Gopal-Khadka/devgram/wiki/Architecture) page.
 
 ## Contributing
 
