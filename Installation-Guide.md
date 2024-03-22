@@ -3,7 +3,7 @@
 This guide provides step-by-step instructions on how to set up and install DevGram—a social media platform designed exclusively for developers. Before proceeding with the installation, please ensure that you have the following prerequisites:
 
 - Node.js (version 18 or above) and npm (Node Package Manager) installed on your machine.
-- MySQL database server installed and running.
+- MongoDB database server installed and running.
 - Google and GitHub developer accounts (for authentication purposes).
 
 ## Step 1: Clone the Repository
@@ -49,9 +49,9 @@ npm install
 3. Add the following environment variables and configure them according to your setup:
 
 ```plaintext
-DB_HOST=your_mysql_host
-DB_USER=your_mysql_username
-DB_PASSWORD=your_mysql_password
+DB_HOST=your_mongodb_host
+DB_USER=your_mongodb_username
+DB_PASSWORD=your_mongodb_password
 DB_NAME=devgram
 GOOGLE_CLIENT_ID=your_google_client_id
 GOOGLE_CLIENT_SECRET=your_google_client_secret
@@ -59,11 +59,11 @@ GITHUB_CLIENT_ID=your_github_client_id
 GITHUB_CLIENT_SECRET=your_github_client_secret
 ```
 
-Make sure to replace `your_mysql_host`, `your_mysql_username`, `your_mysql_password`, `your_google_client_id`, `your_google_client_secret`, `your_github_client_id`, and `your_github_client_secret` with your actual values.
+Make sure to replace `your_mongodb_host`, `your_mongodb_username`, `your_mongodb_password`, `your_google_client_id`, `your_google_client_secret`, `your_github_client_id`, and `your_github_client_secret` with your actual values.
 
 ## Step 4: Set Up the Database
 
-1. Ensure that your MySQL database server is running.
+1. Ensure that your MongoDB database server is running.
 2. Create a new database named `devgram` (or the name you specified in the `.env` file).
 3. Import the database schema by running the following command in the project's root folder:
 
